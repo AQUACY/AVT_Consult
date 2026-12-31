@@ -1,0 +1,69 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.testing.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+node_modules/
+
+# Laravel
+backend/storage/*.key
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+backend/public/hot
+backend/public/storage
+backend/public/build
+backend/.phpunit.result.cache
+backend/.phpunit.cache
+backend/auth.json
+
+# Frontend
+frontend/dist/
+frontend/.quasar/
+frontend/src-cordova/
+frontend/src-capacitor/
+frontend/src-electron/
+frontend/.eslintcache
+
+# Docker / local data
+infrastructure/docker/data/
+*.sql
+*.sql.gz
+
+# Logs and coverage
+*.log
+coverage/
+backend/coverage/
+frontend/coverage/
+
+# Misc
+*.cache
+.php-cs-fixer.cache
